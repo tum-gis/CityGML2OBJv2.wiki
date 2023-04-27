@@ -5,7 +5,7 @@ This Wiki contains a more detaile description of this project's implementation. 
 ----> insert the diagram that displays the structure of the wiki
 
 
-* General Overview on the project:   ---> insert link to the page containing the diagram and the genaeral concepts 
+* [General overview on the project](https://github.com/tum-gis/citygml2obj-2.0/wiki/General-Overview-on-the-Project#general-overview-on-the-project)
 * Overview on the code structure:    ---> insert link to the overview on the code page
 * Overview the optional parameters:  ---> insert link to the page for the overview on the optional parameters
 * Methodological Conepts:            ---> insert link to the page for the overview on the methodology (Iteration / Triangulation Translation)
