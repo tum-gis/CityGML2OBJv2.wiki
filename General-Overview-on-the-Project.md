@@ -1,0 +1,3 @@
+# General Overview on the Project
+
+This project builds on the the code that was initially created by [Filip Biljecki](https://github.com/fbiljecki), [Hugo Ledoux](https://github.com/hugoledoux) and [Ravi Peters](https://github.com/Ylannl) from [TU Delft](https://github.com/tudelft3d). the original (archived) repository can sill be found here: https://github.com/tudelft3d/CityGML2OBJs. The goal of this project is to adapt their code to Python3 and to extend or improve its functionalities. 
