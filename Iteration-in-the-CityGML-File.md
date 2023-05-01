@@ -18,5 +18,4 @@ The following Diagram gives an Overview on the general concept of the iterations
 `Bridge` 
 . This iteration takes place in the `CityGML2OBJs.py` - file.
 
-* Iteration over all the polygons
-The polygons of an object are found by the application of the `markup3dmodule.polygonFinder(...)` `in the markup3dmodule.py` - file.  The iteration over the resulting set of polygons takes place in the `CityGML2OBJs.py` - file.
+* Iteration over all the polygons. The polygons of an object are found by the application of the `markup3dmodule.polygonFinder(...)` `in the markup3dmodule.py` - file.  The iteration over the resulting set of polygons takes place in the `CityGML2OBJs.py` - file.
