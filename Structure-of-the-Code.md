@@ -1,6 +1,12 @@
 ## General Information
-The project consists of the following 6 files.
 
+The general structure of the project is displayed in the following dependency diagram:
+
+<div style="text-align:center">
+  <img src="https://user-images.githubusercontent.com/44395224/235505743-9edc3215-7f03-464d-ba42-543ce88d803a.svg"  width="600">
+</div>
+
+<br></br>
 `CityGML2OBJs.py`
 
 `polygon3dmodule.py`
@@ -13,6 +19,7 @@ The project consists of the following 6 files.
 
 `plotcolorbar.py`
 
+<br></br>
 ## `CityGML2OBJs.py`
 
 This is the main file of the functionality. It contains the main function and the following functionalities:
