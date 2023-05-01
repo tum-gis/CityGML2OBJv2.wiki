@@ -1,5 +1,3 @@
-# Iteration in the CityGML-File
-
 The following Diagram gives an Overview on the general concept of the iterations that are used in the functionality. The following diagram only applies for the standard settings without the incorporation of any optional parameters:
 
 <br></br>
