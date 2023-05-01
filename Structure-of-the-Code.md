@@ -1,4 +1,3 @@
-# Structureof the Code
 ## General Information
 The project consists of the following 6 files.
 
