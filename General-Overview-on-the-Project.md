@@ -5,8 +5,8 @@ The goal of this project is to adapt their code to Python3 and to extend or impr
 ![General-Approach-CityGML2OBJ drawio(1)](https://user-images.githubusercontent.com/44395224/234876574-0eaeb315-f8c0-4fd6-9c0d-306704f8f301.png)
 <br></br>
 
-More information about the iteration over the objects in the CityGML document and the extraction of the points and coordinates can be found in this wiki page: ---> insert link to wiki page
+More information about the iteration over the objects in the CityGML document and the extraction of the points and coordinates can be found in [this](https://github.com/tum-gis/citygml2obj-2.0/wiki/Iteration-in-the-CityGML-File)  wiki page.
 
-More information about the triangulation polygons can be found in this Wiki file: ---> insert link to the wiki file
+More information about the triangulation polygons can be found in this Wiki file.
 
 This project offers a number of optional functionalities in addition to this. A summary of these optional functionalities can be found in this page of the wiki ---> insert link 
