@@ -47,6 +47,15 @@ The following functions are used in order to analyze lists of points:
 * `highestPoint(...)` a function that is used in order to find the highest point in a list of points (not the index, but the point itself)
 * `centroid(...)` a function that is used in  order to find the centroid of a collection of points, given in form of a list
 * `point_inside(...)`a function that returns a point inside a poygon that is described by a list of points (assusmes validity). this function makes use of the shapely library. (This function is currently not used in the default settings, as it has lead to problems with polygons that contain holes)
+* `plane(...)` a function that returns the plane equation of three given points
+* `get_height(...)` a function to calculate the missing coordinate from the plane equation and the partial coordinates
+* `get_y(...)` a function to calculate the missing coordinate from the plane equation and the partial coordinates
+* `compare_normals(...)` a function that estimates, if two normals are equal with respect to certain, given tolerance (set to 10e-2)
+* `reverse_vertices(...)` a function that reverses a set of goven vertices
+* `has_duplicates(...)` a function that checks, if there are duplicates in a given sequence
+* `triangulation(...)` this function is used in order to perform the triangulation. More infromation can be found here ---> insert link to the wiki page
+ 
+
 
 Some auxiliary mathematical functions are found here, too:
 
