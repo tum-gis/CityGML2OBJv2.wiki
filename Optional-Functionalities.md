@@ -6,3 +6,7 @@ If this functionality is invoked, the CityGML datasets in the input folder are t
 ![Better_Window](https://user-images.githubusercontent.com/44395224/235750325-041b6144-0a08-46b0-8e9d-f0566aa6f501.png)
 
 The image on the left side displays the circular window without translation into a local CRS. the image in the right side shows, how the translation into a local CRS has improved the result.
+
+The concept of the implementation is summarized in the following diagram: 
+
+![Translation_Workflow drawio](https://user-images.githubusercontent.com/44395224/235760922-107ba3cf-ffd8-420b-a347-3aa5450e20a5.svg)
