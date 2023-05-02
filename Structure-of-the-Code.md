@@ -6,10 +6,12 @@ The general structure of the project is displayed in the following dependency di
   <img src="https://user-images.githubusercontent.com/44395224/235505743-9edc3215-7f03-464d-ba42-543ce88d803a.svg"  width="600">
 </div>
 
-The following diagram gives a more detailed overview on the dependences in the project:
+<br></br>
+The following diagram gives a more detailed overview on the dependences in the project. Only the files that are important to the conversion are contained, here. The files that support the experimental solar irradiation functionality are not included in the diagram.
 
+<br></br>
 <div style="text-align:center">
-  <img src="https://user-images.githubusercontent.com/44395224/235728705-2c576237-d8c0-44da-a681-0c2a1695c6e0.svg"  width="600">
+  <img src="https://user-images.githubusercontent.com/44395224/235728705-2c576237-d8c0-44da-a681-0c2a1695c6e0.svg"  width="1500">
 </div>
 
 <br></br>
