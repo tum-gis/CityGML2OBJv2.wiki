@@ -5,5 +5,5 @@ This Wiki contains a more detaile description of this project's implementation. 
 * [General overview on the project](https://github.com/tum-gis/citygml2obj-2.0/wiki/General-Overview-on-the-Project#general-overview-on-the-project)
 * [Overview on the code structure](https://github.com/tum-gis/citygml2obj-2.0/wiki/Structure-of-the-Code)
 * [Overview the optional parameters](https://github.com/tum-gis/citygml2obj-2.0/wiki/Optional-Functionalities)
-* Methodological Conepts:  [Iteration](https://github.com/tum-gis/citygml2obj-2.0/wiki/Iteration-in-the-CityGML-File), [Triangulation](https://github.com/tum-gis/citygml2obj-2.0/wiki/Triangulation)   
+* Methodological Concepts:  [Iteration](https://github.com/tum-gis/citygml2obj-2.0/wiki/Iteration-in-the-CityGML-File), [Triangulation](https://github.com/tum-gis/citygml2obj-2.0/wiki/Triangulation)   
 * [Limitations](https://github.com/tum-gis/citygml2obj-2.0/wiki/Limitations)    
