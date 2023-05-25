@@ -9,8 +9,6 @@ The general structure of the project is displayed in the following dependency di
 <br></br>
 The following diagram gives a more detailed overview on the dependencies in the project. Only the files that are important to the conversion are contained, here. The files that support the experimental solar irradiation functionality are not included in the diagram.
 
-------> ich muss dieses Diagramm nochmal kontrollieren, nicht dass da noch irgendwo ein Fehler drinnen ist
-
 <br></br>
 <div style="text-align:center">
   <img src="https://user-images.githubusercontent.com/44395224/235728705-2c576237-d8c0-44da-a681-0c2a1695c6e0.svg"  width="1500">
