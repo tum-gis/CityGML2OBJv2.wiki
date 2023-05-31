@@ -3,8 +3,9 @@
 The general structure of the project is displayed in the following dependency diagram:
 
 <div style="text-align:center">
-  <img src="https://user-images.githubusercontent.com/44395224/235505743-9edc3215-7f03-464d-ba42-543ce88d803a.svg"  width="600">
+  <img src="https://github.com/tum-gis/citygml2obj-2.0/assets/44395224/a736844e-3a0a-465a-9a38-399f80af731d"  width="600">
 </div>
+
 
 <br></br>
 The following diagram gives a more detailed overview on the dependencies in the project. Only the files that are important to the conversion are contained, here. The files that support the experimental solar irradiation functionality are not included in the diagram.
