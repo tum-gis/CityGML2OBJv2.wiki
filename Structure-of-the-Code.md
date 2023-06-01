@@ -40,7 +40,7 @@ This is the main file of the functionality. It contains the main function and th
 
 * Iterarting over and reading all the files in the input directory. The following file extensions are supported: `*.gml`, `*.GML`, `*.xml`, `*.XML`
 * Definition of the Namespaces. There are different definitions for `CityGML 1.0` and `CityGML 2.0`. The version of the CityGML file is identified by the analysis of the root tag.
-* Iteration within the CityGML file. Detailed information about the iteration can be found here.
+* Iteration within the CityGML file. Detailed information about the iteration can be found [here](https://github.com/tum-gis/CityGML2OBJv2/wiki/Iteration-in-the-CityGML-File).
 * Writing of the OBJ file
 
 ## `polygon3dmodule.py`
@@ -96,8 +96,7 @@ This file contains the following functionalities:
 
 ## `CityGMLTranslation.py`
 
-this file contains a functionality that can be used to perform a horizontal translation of a whole CityGML dataset. More information on this functionality can be found [here]---> insert link
-
+this file contains a functionality that can be used to perform a horizontal translation of a whole CityGML dataset. 
 This file contains the following functionalities:
 
 * `getEnvelopes(...)` This function is used to extract the coordinates of the envelopes from a given CityGML dataset. 
