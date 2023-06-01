@@ -12,8 +12,9 @@ The following diagram gives a more detailed overview on the dependencies in the 
 
 <br></br>
 <div style="text-align:center">
-  <img src="https://user-images.githubusercontent.com/44395224/235728705-2c576237-d8c0-44da-a681-0c2a1695c6e0.svg"  width="1500">
+  <img src="https://github.com/tum-gis/CityGML2OBJv2/assets/44395224/a25ecf66-9fd1-40fd-9c5b-ecb79515fec8"  width="1500">
 </div>
+
 
 <br></br>
 `CityGML2OBJs.py`
