@@ -32,7 +32,7 @@ If this functionality is invoked, the CityGML datasets in the input folder are t
 
 ![Better_Window](https://user-images.githubusercontent.com/44395224/235750325-041b6144-0a08-46b0-8e9d-f0566aa6f501.png)
 
-The image on the left side displays the circular window without translation into a local CRS. the image in the right side shows, how the translation into a local CRS has improved the result.
+The image on the left side displays the circular window without translation into a local CRS. the image in the right side shows, how the translation into a local CRS before processing has improved the result.
 
 ### Concept
 The concept of the implementation is summarized in the following diagram: 
@@ -47,3 +47,36 @@ The translation parameters are calculated ba averaging the upper and lower corne
 ### Application of the translation parameters
 
 To apply the translation parameters, the strings that contain the translation parameters have to be identified, splitted and parsed. For this purpose, the functions `def appyTranslationToCityGML(...)` and  `def splitAndApplyTrafo(...)` are used. The addition of the translation parameters to the coordinates is implemented in two ways. The first is simply based on the `Decimal` library. A precision of 28 digits is user here. The second approach is implemented in the function `def performStableAddition(...)`. This is an experimental function that should only be used very carefully as errors can not be excluded. Therefore it is not used in the project by default.
+
+## Component separation
+Invoke with the optional parameter `-sepC 1`.
+
+This option can be used to separate the different components (walls / roofs / windows / etc.) into individual output files. The `index.json` file contains information on the gml:id, the gml:parentID and the tag of the objects represented in the indexed files. 
+
+This functionality only works for CityGML 1.0 and CityGML 2.0. Version 3.0 is currently not supported. Support for CityGML 3.0 is planned for the future.
+
+
+## Addition of Bounding Box
+Invoke with the optional parameter `-addBB 1`.
+
+Currently, this option can only be used along with the `-sepC 1` option. If the `-sepC 1` option is not invoked, `-addBB 1` will not have any effect.
+  
+![Screenshot from 2024-08-01 10-15-18](https://github.com/user-attachments/assets/69485f24-436b-4d9b-bdf8-cf0c11b18acd)
+
+Small triangles indicating the buffered bounding box of the building.
+
+
+## Approximate Windows
+Invoke with the optional parameter `-appW 1`.
+
+Currently, this option can only be used along with the `-sepC 1` option. If the `-sepC 1` option is not invoked, `-appW 1` will not have any effect.
+
+This option can be used to approximate intricate widows that comprise a large number of polygons by their convex hull. 
+
+ 
+<img src="https://github.com/user-attachments/assets/581ed765-1cdc-48c3-a5ef-5a1619be9d37" alt="Screenshot from 2024-08-01 10-29-16" width="300" height="200">
+<img src="https://github.com/user-attachments/assets/3313e6df-7ead-4f29-b2e0-5a9ff3088d5a" alt="Screenshot from 2024-08-01 10-30-28" width="300" height="200">
+
+The same window from slightly different perspectives. Left: The original, detailed window geometry. Right: The approximation by the convex hull of the window.
+
+
